@@ -1,0 +1,8 @@
+services:
+  undb:
+    image: ghcr.io/undb-io/undb:latest
+    container_name: undb
+    ports:
+      - "3721:3721"
+    volumes:
+      - ./undb:/usr/src/app/.undb

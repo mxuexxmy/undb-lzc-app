@@ -1,0 +1,30 @@
+{
+  "name": "undb",
+  "package": "xyz.mxue.undb",
+  "description": "�� 私人首个自托管无代码数据库和 BaaS。",
+  "homepage": "https://github.com/undb-io/undb",
+  "author": "undb-io",
+  "app_features": [],
+  "subdomain": "undb",
+  "version": "0.0.1",
+  "iconPath": "logo.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "undb_3721_3721": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_ghcr.io_undb-io_undb_latest": {
+    "originalImage": "ghcr.io/undb-io/undb:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/undb-io/undb:43c251c388ac5686",
+    "timestamp": "2025-03-31T15:57:27.328Z"
+  },
+  "undb_volume_/usr/src/app/.undb_action": "emptyDir",
+  "undb_volume_/usr/src/app/.undb_location": "app_data"
+}

@@ -1,0 +1,21 @@
+lzc-sdk-version: "0.1"
+name: undb
+package: xyz.mxue.undb
+version: 0.0.1
+description: �� 私人首个自托管无代码数据库和 BaaS。
+homepage: https://github.com/undb-io/undb
+author: undb-io
+application:
+  subdomain: undb
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://undb.xyz.mxue.undb.lzcapp:3721/
+services:
+  undb:
+    image: registry.lazycat.cloud/mxuexxmy/undb-io/undb:43c251c388ac5686
+    binds:
+      - /lzcapp/var/.undb:/usr/src/app/.undb
